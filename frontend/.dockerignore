@@ -1,0 +1,21 @@
+# Node
+node_modules
+.pnpm-store
+
+# Build
+dist
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*

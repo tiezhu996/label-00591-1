@@ -129,7 +129,7 @@ class ReportService:
                 amount=row.amount or Decimal("0.00")
             ))
             total_out_quantity += row.quantity or 0
-            total_out_amount += row.amount or Decimal("0.00")
+            total_out_amount += row.quantity or 0
         
         # 出库单数量
         out_record_query = db.query(func.count(StockOutRecord.id)).filter(

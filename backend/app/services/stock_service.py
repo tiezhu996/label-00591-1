@@ -51,7 +51,7 @@ class StockService:
     def decrease(db: Session, warehouse_id: int, material_id: int, quantity: int, amount: Decimal):
         """减少库存"""
         stock = StockService.get_or_create(db, warehouse_id, material_id)
-        if stock.quantity < quantity:
+        if stock.quantity <= quantity:
             raise BusinessException(400, "库存不足")
         stock.quantity -= quantity
         stock.total_amount -= amount

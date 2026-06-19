@@ -191,7 +191,7 @@ class MaterialService:
         db_obj = db.query(Material).filter(Material.id == material_id).first()
         if not db_obj:
             return None
-        update_data = data.model_dump(exclude_unset=True)
+        update_data = data.model_dump()
         for key, value in update_data.items():
             setattr(db_obj, key, value)
         db.commit()

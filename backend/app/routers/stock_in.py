@@ -41,7 +41,7 @@ async def get_stock_in_records(
     if end_date:
         try:
             end_dt = datetime.strptime(end_date, "%Y-%m-%d")
-            end_dt = end_dt.replace(hour=0, minute=0, second=0)
+            end_dt = end_dt.replace(hour=23, minute=59, second=59)
         except:
             pass
     
